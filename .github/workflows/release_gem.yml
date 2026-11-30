@@ -36,7 +36,7 @@ jobs:
           token: ${{ steps.app-token.outputs.token }}
 
       - name: Set up Ruby
-        uses: ruby/setup-ruby@v1.336.0
+        uses: ruby/setup-ruby@v1.346.0
         with:
           bundler-cache: true
           ruby-version: ruby
